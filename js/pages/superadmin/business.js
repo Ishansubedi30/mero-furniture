@@ -1,0 +1,1 @@
+Pages.superadmin.business=['Business settings',()=>H('Business settings','Store identity, money and delivery')+P('',F('Business name|Address|Map coordinates|Phone:tel|Email:email|Opening hours|Social links|Logo:file|Currency:sel=NPR|Tax or VAT rate:number|Payment methods|Delivery zones and charges:area','Save settings'))];

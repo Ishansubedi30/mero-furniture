@@ -1,0 +1,1 @@
+Pages.public.contact=['Contact',()=>H('Contact us','Send an enquiry or visit the showroom')+Two(P('Enquiry form',F('Name|Email:email|Phone:tel|Subject:sel=Product,Order,Delivery,Custom request|Message:area','Send enquiry')),`<div>${P('Store details','<p>Address, phone, email, opening hours and social links: to be confirmed.</p>')}<br>${ph('Location map')}</div>`)];

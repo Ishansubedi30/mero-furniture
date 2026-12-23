@@ -1,0 +1,1 @@
+Pages.customer.reviews=['My reviews',()=>H('My reviews','Rate completed orders')+Two(P('Write a review',F('Product:sel=Bookshelf|Rating:sel=5,4,3,2,1|Your review:area','Submit review')),P('Submitted','<p>★★★★★ Oak desk, verified purchase, awaiting approval</p>'))];

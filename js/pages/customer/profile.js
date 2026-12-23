@@ -1,0 +1,1 @@
+Pages.customer.profile=['My profile',()=>H('My profile','Personal details and preferences')+Two(P('Details',F('Name|Phone:tel|Email:email|Promotional messages:sel=Allow,Do not send','Save changes')),P('Security',F('Current password:password|New password:password','Change password')+'<br>'+B('Request account closure',0,1)))];

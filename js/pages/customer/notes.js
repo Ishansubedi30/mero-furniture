@@ -1,0 +1,1 @@
+Pages.customer.notes=['Notifications',()=>H('Notifications','Order and account updates',B('Mark all read',0,1))+T('Date|Message|Type',['20 Dec|Quotation version 2 sent for CR-207|Custom request','16 Dec|Production started for MF-1042|Order','13 Dec|Rs. 30,000 received for MF-1042|Payment'])];

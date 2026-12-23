@@ -1,0 +1,1 @@
+Pages.admin.orders=['Order queue',r=>H('Orders','Standard and custom orders')+Find('Search order or customer','All statuses,Awaiting Payment,Confirmed,In Production,Ready for Pickup/Dispatch,Delivered,Cancelled')+T(OC,orders,r+'-order')+Pg];

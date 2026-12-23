@@ -1,0 +1,1 @@
+Pages.auth.staff=['Staff login',()=>H('Staff login','Accounts are created by the store owner')+F('Work email:email|Password:password|Verification code','Log in as Admin','a-dash')+'<p class="links"><a href="#s-dash">Preview Super Admin</a><a href="#login">Customer log in</a></p>'];

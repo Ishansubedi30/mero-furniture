@@ -1,0 +1,1 @@
+Pages.public.cart=['Cart',()=>H('Your cart','2 products')+items+Two(P('Update cart',F('Quantity:number|Discount code','Update cart')+'<br>'+B('Remove item',0,1)),P('Order summary',sum+B('Proceed to checkout','checkout')))];

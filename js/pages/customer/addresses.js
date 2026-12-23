@@ -1,0 +1,1 @@
+Pages.customer.addresses=['My addresses',()=>H('My addresses','Delivery and billing')+Two(P('Home (default)','<p>Sample street, city</p>'+B('Edit',0,1)+' '+B('Remove',0,1)),P('Add address',F('Recipient|Phone:tel|Address line|City or area|Postal code|Delivery instructions:area','Save address')))];

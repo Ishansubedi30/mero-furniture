@@ -1,0 +1,1 @@
+Pages.customer.orders=['My orders',()=>H('My orders','Current and past orders')+Find('Search order number','All types,Standard,Custom')+Find('Status','All statuses,Awaiting Payment,In Production,Delivered,Cancelled')+T(MC,mine,'u-order')+Pg];

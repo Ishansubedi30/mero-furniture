@@ -1,0 +1,1 @@
+Pages.public.confirmation=['Order confirmation',()=>H('Order MF-1042 placed','In production. Rs. 30,000 received by bank transfer; Rs. 74,000 balance due.')+items+P('Summary',sum+B('Track order','u-order'))];

@@ -1,0 +1,1 @@
+const chip=c=>/^(New|Pending|Low Stock|Unpaid|Awaiting Payment|Under Review|Partially Paid|Out of Stock|Refund Pending)$/.test(c)?`<span class="chip w">${c}</span>`:/^(Paid|Active|Delivered|In Stock|Confirmed|Resolved|In Production|Published|Sent|Quotation Sent|Scheduled|In Progress|Dispatched|Made to Order|Accepted)$/.test(c)?`<span class="chip">${c}</span>`:c;

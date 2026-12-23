@@ -1,0 +1,1 @@
+Pages.auth.reset=['Password reset',()=>H('Reset password','We will send a verification code')+F('Email or phone','Send code')+'<hr>'+F('Verification code|New password:password','Save new password','login')+'<p class="links"><a href="#login">Back to log in</a></p>'];

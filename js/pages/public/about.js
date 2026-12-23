@@ -1,0 +1,1 @@
+Pages.public.about=['About',()=>H('About Mero Furniture','Our story, craft and showroom')+Two(ph('Workshop',1),P('Our story','<p>Space for the store history, the makers, materials used and service promise. Final text to be supplied by the business.</p>'))+S(['Craft|Made with care','Materials|Chosen to last','Service|Delivery and fitting'])+ph('Showroom and team')];

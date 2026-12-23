@@ -1,0 +1,1 @@
+Pages.auth.signup=['Sign up',()=>H('Create your account','For customers')+F('Full name|Phone:tel|Email:email|City|Password:password|Confirm password:password','Create account','u-dash')+'<p class="links"><a href="#login">I already have an account</a></p>'];

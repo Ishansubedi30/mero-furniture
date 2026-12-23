@@ -1,0 +1,1 @@
+Pages.auth.login=['Login',()=>H('Welcome back','Log in to your account')+F('Email or phone|Password:password','Log in','u-dash')+'<p class="links"><a href="#reset">Forgot password?</a><a href="#signup">Create an account</a><a href="#staff">Staff login</a></p>'];

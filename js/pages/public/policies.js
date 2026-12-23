@@ -1,0 +1,1 @@
+Pages.public.policies=['Policies',()=>H('Store policies','Final wording needs business approval')+policies.map(n=>`<div class="card" style="margin-bottom:12px"><h3>${n} policy</h3><p>Scope, conditions, time limits and how to get help.</p></div>`).join('')];

@@ -1,0 +1,1 @@
+Pages.public.faqs=['FAQs',()=>H('Frequently asked questions','Quick answers')+$('How long does a custom order take?|Can I change a quotation?|Which payment methods are accepted?|Do you deliver and install?|Can I cancel an order?').map(q=>`<details class="card" style="margin-bottom:10px"><summary>${q}</summary><p>Answer to be confirmed by the business.</p></details>`).join('')];

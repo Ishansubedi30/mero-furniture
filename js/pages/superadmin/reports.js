@@ -1,0 +1,1 @@
+Pages.superadmin.reports=['Reports',()=>H('Reports and exports','Choose a report, period and format')+P('Build report',F('Report:sel=Sales,Payments,Expenses,Inventory,Margin estimate|From:date|To:date|Format:sel=CSV,Spreadsheet,PDF','Export report'))];
